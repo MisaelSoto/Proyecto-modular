@@ -1,0 +1,40 @@
+version: "3.1"
+intents:
+  - saludar
+  - despedir
+  - clima_laboral_positivo
+  - clima_laboral_negativo
+  - sugerencia
+  - consultar_proceso
+
+responses:
+  utter_bienvenida:
+  - text: "¡Hola! Soy tu asistente para evaluar el clima laboral. Tu participación es completamente anónima."
+
+  utter_explicacion_anonimato:
+  - text: "Tus respuestas son 100% anónimas. Solo se usarán para mejorar el ambiente laboral."
+
+  utter_agradecimiento:
+  - text: "Gracias por compartir tu experiencia positiva."
+
+  utter_empatia:
+  - text: "Lamento escuchar eso. Tu feedback es importante para mejorar."
+
+  utter_pregunta_aspectos_positivos:
+  - text: "¿Qué aspectos positivos destacarías de tu equipo o área?"
+
+  utter_agradecimiento_sugerencia:
+  - text: "Gracias por tu sugerencia, la tomaremos en cuenta."
+
+  utter_despedida:
+  - text: "Gracias por tu participación. ¡Ten un excelente día!"
+
+actions:
+  - action_registrar_feedback
+  - action_registrar_sugerencia
+  - action_guardar_sesion
+  - action_analizar_sentimiento
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

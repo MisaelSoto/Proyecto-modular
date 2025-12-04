@@ -1,0 +1,43 @@
+version: "3.1"
+nlu:
+- intent: saludar
+  examples: |
+    - hola
+    - buenos días
+    - hey
+    - saludos
+
+- intent: despedir
+  examples: |
+    - adiós
+    - hasta luego
+    - chao
+    - nos vemos
+
+- intent: clima_laboral_positivo
+  examples: |
+    - me siento bien en el trabajo
+    - el ambiente es agradable
+    - me llevo bien con mis compañeros
+    - estoy contento con mi equipo
+
+- intent: clima_laboral_negativo
+  examples: |
+    - estoy estresado
+    - hay mucho conflicto
+    - no me siento valorado
+    - el ambiente es tenso
+
+- intent: sugerencia
+  examples: |
+    - sugiero que
+    - propongo que
+    - sería bueno que
+    - podrían mejorar
+
+- intent: consultar_proceso
+  examples: |
+    - ¿cómo funciona esto?
+    - ¿qué pasa con mis respuestas?
+    - ¿son anónimas?
+    - ¿quién ve esto?

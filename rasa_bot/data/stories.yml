@@ -1,0 +1,19 @@
+version: "3.1"
+stories:
+- story: Evaluación positiva
+  steps:
+  - intent: saludar
+  - action: utter_bienvenida
+  - intent: clima_laboral_positivo
+  - action: utter_agradecimiento
+  - action: action_registrar_feedback
+  - action: utter_pregunta_aspectos_positivos
+
+- story: Evaluación con sugerencias
+  steps:
+  - intent: clima_laboral_negativo
+  - action: utter_empatia
+  - action: action_registrar_feedback
+  - intent: sugerencia
+  - action: utter_agradecimiento_sugerencia
+  - action: action_registrar_sugerencia

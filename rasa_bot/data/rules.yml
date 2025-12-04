@@ -1,0 +1,18 @@
+version: "3.1"
+rules:
+- rule: Saludo inicial
+  steps:
+  - intent: saludar
+  - action: utter_bienvenida
+  - action: utter_explicacion_anonimato
+
+- rule: Despedida
+  steps:
+  - intent: despedir
+  - action: utter_despedida
+  - action: action_guardar_sesion
+
+- rule: Confirmar anonimato
+  steps:
+  - intent: consultar_proceso
+  - action: utter_explicacion_anonimato
